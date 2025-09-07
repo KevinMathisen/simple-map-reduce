@@ -4,6 +4,9 @@ Assignment 1 in IN5170 at UIO.
 
 Program which uses concurrent threads and map-reduce to efficiently calculcate the sum of squares up to a given number. 
 
+## Requirements
+- Java
+
 ## Usage
 From the root of the project, either use makefile:
 ```bash
